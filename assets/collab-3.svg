@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22272E"/>
+      <stop offset="100%" stop-color="#0E1114"/>
+    </linearGradient>
+    <linearGradient id="knit3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8DCF0"/>
+      <stop offset="100%" stop-color="#96B5D4"/>
+    </linearGradient>
+    <linearGradient id="skin3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCA27D"/>
+      <stop offset="100%" stop-color="#B67954"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg3)"/>
+  <circle cx="480" cy="140" r="220" fill="#2E3640" opacity="0.35"/>
+  <!-- Sleek Dark Hair Back -->
+  <path d="M165 260 Q175 110 300 110 Q425 110 435 260 L452 475 L148 475 Z" fill="#121214"/>
+  <!-- Pastel Blue Knit Sweater -->
+  <path d="M55 720 L100 500 Q165 438 300 438 Q435 438 500 500 L545 720 Z" fill="url(#knit3)"/>
+  <path d="M238 438 Q300 492 362 438" fill="none" stroke="#7D9EC0" stroke-width="10"/>
+  <!-- Neck -->
+  <rect x="260" y="366" width="80" height="82" rx="18" fill="#B57955"/>
+  <!-- Face -->
+  <path d="M210 248 Q210 154 300 154 Q390 154 390 248 Q390 382 300 398 Q210 382 210 248 Z" fill="url(#skin3)"/>
+  <!-- Center-Part Hair Framing -->
+  <path d="M204 252 Q212 135 300 135 Q255 190 220 295 Z" fill="#151517"/>
+  <path d="M396 252 Q388 135 300 135 Q345 190 380 295 Z" fill="#151517"/>
+  <!-- Eyes & Smile -->
+  <path d="M242 252 Q258 245 274 252" fill="none" stroke="#181412" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M326 252 Q342 245 358 252" fill="none" stroke="#181412" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="258" cy="270" r="5.5" fill="#16110E"/>
+  <circle cx="342" cy="270" r="5.5" fill="#16110E"/>
+  <path d="M262 332 Q300 366 338 332 Z" fill="#FFFFFF"/>
+</svg>

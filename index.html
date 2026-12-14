@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jijo Rajan — Brand Identity, Graphic, Motion &amp; UI/UX Designer</title>
+  <meta name="description"
+    content="Portfolio of Jijo Rajan — Brand Identity Designer, Graphic Designer, Motion Designer, and UI/UX Designer with 5+ years of experience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Hidden SVG Filter Definitions for Live Photographic Silhouettes & Duotones -->
+  <svg class="svg-defs" aria-hidden="true" width="0" height="0" style="position:absolute;pointer-events:none;">
+    <defs>
+      <filter id="silhouette-threshold" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="
+          0.33 0.33 0.33 0 0
+          0.33 0.33 0.33 0 0
+          0.33 0.33 0.33 0 0
+          0    0    0    1 0" />
+        <feComponentTransfer>
+          <feFuncR type="discrete" tableValues="0 0 0 0 0 1 1 1" />
+          <feFuncG type="discrete" tableValues="0 0 0 0 0 1 1 1" />
+          <feFuncB type="discrete" tableValues="0 0 0 0 0 1 1 1" />
+        </feComponentTransfer>
+      </filter>
+
+      <filter id="duotone-red-cyan" color-interpolation-filters="sRGB">
+        <feGaussianBlur stdDeviation="5 0" result="blur" />
+        <feColorMatrix in="blur" type="matrix" values="
+          0.33 0.33 0.33 0 0
+          0.33 0.33 0.33 0 0
+          0.33 0.33 0.33 0 0
+          0    0    0    1 0" result="gray" />
+        <feComponentTransfer in="gray">
+          <feFuncR type="table" tableValues="0.98 0.96 0.92 0.25 0.72" />
+          <feFuncG type="table" tableValues="0.06 0.08 0.14 0.76 0.93" />
+          <feFuncB type="table" tableValues="0.02 0.04 0.12 0.96 1.00" />
+        </feComponentTransfer>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- =========================================================
+       TOP HEADER BAR (FIGMA DESKTOP - 1)
+  ========================================================== -->
+  <header class="site-header" id="top">
+    <div class="figma-container header-inner">
+      <nav class="header-nav" aria-label="Portfolio discipline filter">
+        <button class="nav-link filter-chip" type="button" data-filter="graphic" aria-pressed="false">Graphics Design</button>
+        <button class="nav-link filter-chip" type="button" data-filter="uiux" aria-pressed="false">UIUX</button>
+        <button class="nav-link filter-chip" type="button" data-filter="motion" aria-pressed="false">Motion Graphics</button>
+      </nav>
+
+      <a href="#top" class="brand-name" id="brandResetBtn">Jijo Rajan</a>
+
+      <div class="header-actions">
+        <button class="nav-link" id="headerContactBtn" type="button">Contact</button>
+        <button class="header-behance-btn" id="headerBehanceBtn" type="button" aria-label="Open Behance project showcase">
+          <img src="assets/behance-icon.png" alt="Behance" width="24" height="24" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SECTION 1: 3x2 PORTFOLIO GRID (FIGMA DESKTOP - 1)
+    ========================================================== -->
+    <section class="portfolio-grid-section" id="work">
+      <div class="figma-container">
+        <div class="work-grid" id="workGrid">
+          <!-- Row 1 -->
+          <article class="work-card" data-category="graphic" data-id="01" tabindex="0">
+            <div class="work-card-media" aria-hidden="true"></div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">Graphics Design</h3>
+              <p class="work-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="uiux" data-id="11" tabindex="0">
+            <div class="work-card-media" aria-hidden="true"></div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">Graphics Design</h3>
+              <p class="work-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="motion" data-id="05" tabindex="0">
+            <div class="work-card-media" aria-hidden="true"></div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">Graphics Design</h3>
+              <p class="work-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco</p>
+            </div>
+          </article>
+
+          <!-- Row 2 -->
+          <article class="work-card" data-category="graphic" data-id="03" tabindex="0">
+            <div class="work-card-media" aria-hidden="true"></div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">Graphics Design</h3>
+              <p class="work-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="uiux" data-id="featured" tabindex="0">
+            <div class="work-card-media" aria-hidden="true"></div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">Graphics Design</h3>
+              <p class="work-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="motion" data-id="06" tabindex="0">
+            <div class="work-card-media" aria-hidden="true"></div>
+            <div class="work-card-body">
+              <h3 class="work-card-title">Graphics Design</h3>
+              <p class="work-card-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: FEATURED SPOTLIGHT SPLIT — ZEEDZ & CORNERSTONE
+    ========================================================== -->
+    <section class="featured-section">
+      <div class="container split-layout">
+        <div class="split-left">
+          <span class="micro-index">01 / FEATURED</span>
+        </div>
+
+        <div class="split-right">
+          <div class="featured-header-row">
+            <span class="micro-label">ZEEDZ INNOVATIONS — FOOD DELIVERY &amp; BILLING UI/UX</span>
+            <span class="micro-label">PRODUCT &amp; BRAND</span>
+          </div>
+
+          <div class="featured-media-frame">
+            <img src="assets/featured-popsicle.svg" alt="Zeedz Innovations vibrant consumer campaign and UI system"
+              loading="lazy" />
+          </div>
+
+          <div class="featured-caption-row">
+            <p class="featured-desc">
+              Contributed across startup product development — shaping visual identity, designing end-to-end food
+              delivery and billing UI/UX flows, marketing creatives, and launch strategy with developers and
+              stakeholders.
+            </p>
+            <button class="text-cta-btn" id="openFeaturedCase" type="button">VIEW CASE ↗</button>
+          </div>
+
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>ROLE</dt>
+              <dd>Creative &amp; Product Design Contributor — Zeedz Innovations</dd>
+            </div>
+            <div class="spec-row">
+              <dt>UI/UX SCOPE</dt>
+              <dd>User Flows, Wireframes, Digital Interfaces &amp; Interactive Prototypes</dd>
+            </div>
+            <div class="spec-row">
+              <dt>BRAND &amp; COMMS</dt>
+              <dd>Visual Identity Development, Marketing Creatives &amp; Launch Planning</dd>
+            </div>
+            <div class="spec-row">
+              <dt>COLLABORATION</dt>
+              <dd>Cross-functional Developers, Stakeholders, Design Reviews &amp; Mentoring</dd>
+            </div>
+            <div class="spec-row">
+              <dt>TOOLKIT</dt>
+              <dd>Figma, Adobe Illustrator, Photoshop, After Effects, Webflow</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: SIGNAL RED "CLARITY" BANNER + SOFTWARE PRIORITY PIE
+    ========================================================== -->
+    <section class="clarity-section" id="clarity">
+      <div class="clarity-red-band">
+        <div class="container clarity-red-inner">
+          <div class="clarity-top-meta">
+            <span class="micro-index micro-index-white">02 / SOFTWARE KNOWLEDGE</span>
+            <p class="clarity-manifesto">
+              Core production stack organized by daily mastery — led by Adobe Illustrator, Photoshop, and After Effects
+              (Priority 01), supported by Figma and Premiere Pro (Priority 02).
+            </p>
+          </div>
+          <h2 class="clarity-display">Clarity</h2>
+        </div>
+      </div>
+
+      <div class="clarity-dark-band">
+        <div class="clarity-dark-sheen" aria-hidden="true"></div>
+        <div class="container clarity-dark-inner">
+          <div class="clarity-readout" id="clarityReadout">
+            <span class="readout-code" id="readoutCode">PRIORITY 01 · ILLUSTRATOR · PHOTOSHOP · AFTER EFFECTS</span>
+            <p class="readout-text" id="readoutText">Priority 01 covers daily brand identity, print, and motion
+              production; Priority 02 pairs Figma UI/UX systems with Premiere Pro video editing.</p>
+            <div class="software-priority-tags">
+              <span class="prio-tag"><strong>P1:</strong> Illustrator · Photoshop · After Effects</span>
+              <span class="prio-tag prio-tag-dim"><strong>P2:</strong> Figma · Premiere Pro</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overlapping 5-Segment Software Priority Pie Chart -->
+      <div class="clarity-pie-anchor">
+        <div class="container pie-container">
+          <div class="pie-wrap">
+            <svg class="clarity-pie-svg" viewBox="0 0 420 420" role="img"
+              aria-label="Software knowledge by priority: Priority 1 — Illustrator 25%, Photoshop 25%, After Effects 25%; Priority 2 — Figma 14%, Premiere Pro 11%">
+              <!-- Priority 1: Illustrator 25% (-90deg to 0deg) -->
+              <g class="pie-slice" data-label="PRIORITY 01 · ADOBE ILLUSTRATOR" data-pct="25%"
+                data-detail="Primary vector suite for brand identity systems, custom logo marks, typography, packaging dielines, and brand guidelines.">
+                <path d="M210,210 L210,12 A198,198 0 0,1 408,210 Z" fill="#FFFFFF" />
+                <text x="293" y="122" class="pie-pct pie-pct-dark">25%</text>
+                <text x="293" y="142" class="pie-lbl pie-lbl-dark">P1 · ILLUSTRATOR</text>
+              </g>
+
+              <!-- Priority 2: Figma 14% (0deg to 50.4deg) -->
+              <g class="pie-slice" data-label="PRIORITY 02 · FIGMA" data-pct="14%"
+                data-detail="Secondary UI/UX suite for user flows, wireframing, interactive prototyping, usability testing, and product design systems.">
+                <path d="M210,210 L408,210 A198,198 0 0,1 336.2,362.6 Z" fill="#0B0B0B" />
+                <text x="328" y="262" class="pie-pct pie-pct-sm pie-pct-light">14%</text>
+                <text x="328" y="280" class="pie-lbl pie-lbl-light">P2 · FIGMA</text>
+              </g>
+
+              <!-- Priority 2: Premiere Pro 11% (50.4deg to 90deg) -->
+              <g class="pie-slice" data-label="PRIORITY 02 · ADOBE PREMIERE PRO" data-pct="11%"
+                data-detail="Secondary video post-production tool for campaign edits, educational narration sync, sound effects, and ad cutdowns.">
+                <path d="M210,210 L336.2,362.6 A198,198 0 0,1 210,408 Z" fill="#232327" />
+                <text x="256" y="334" class="pie-pct pie-pct-sm pie-pct-light">11%</text>
+                <text x="256" y="352" class="pie-lbl pie-lbl-light">P2 · PREMIERE</text>
+              </g>
+
+              <!-- Priority 1: After Effects 25% (90deg to 180deg) -->
+              <g class="pie-slice" data-label="PRIORITY 01 · ADOBE AFTER EFFECTS" data-pct="25%"
+                data-detail="Primary motion engine for 2D animation, CBSE science eLearning modules, animated posters, and commercial ad graphics.">
+                <path d="M210,210 L210,408 A198,198 0 0,1 12,210 Z" fill="#F61900" />
+                <text x="127" y="290" class="pie-pct pie-pct-light">25%</text>
+                <text x="127" y="310" class="pie-lbl pie-lbl-light">P1 · AFTER EFFECTS</text>
+              </g>
+
+              <!-- Priority 1: Photoshop 25% (180deg to 270deg) -->
+              <g class="pie-slice" data-label="PRIORITY 01 · ADOBE PHOTOSHOP" data-pct="25%"
+                data-detail="Primary imaging suite for digital advertising, social media creatives, photo manipulation, and campaign key visuals.">
+                <path d="M210,210 L12,210 A198,198 0 0,1 210,12 Z" fill="#ECECEC" />
+                <text x="127" y="122" class="pie-pct pie-pct-dark">25%</text>
+                <text x="127" y="142" class="pie-lbl pie-lbl-dark">P1 · PHOTOSHOP</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: PROFESSIONAL EXPERIENCE & EDUCATION (WHITE)
+    ========================================================== -->
+    <section class="experience-section" id="experience">
+      <div class="container split-layout">
+        <div class="split-left">
+          <span class="micro-index">03 / EXPERIENCE &amp; EDUCATION</span>
+        </div>
+
+        <div class="split-right">
+          <p class="exp-lead">
+            5+ years building brand identities, motion campaigns, eLearning animations, and digital product experiences
+            across Trivandrum, Kollam, and Mumbai.
+          </p>
+
+          <div class="exp-table" id="expTable">
+            <button class="exp-row is-active" type="button" data-index="cornerstone">
+              <span class="exp-dot" aria-hidden="true"></span>
+              <span class="exp-title">Cornerstone Design Agency — Creative Designer (Full-time) · Trivandrum</span>
+              <span class="exp-year">JUL 2023 — PRESENT</span>
+            </button>
+            <button class="exp-row" type="button" data-index="edgamers">
+              <span class="exp-dot" aria-hidden="true"></span>
+              <span class="exp-title">Educational Gamers Pvt. Ltd. — Motion Graphic Artist (Full-time) · Kollam</span>
+              <span class="exp-year">SEP 2021 — JUN 2023</span>
+            </button>
+            <button class="exp-row" type="button" data-index="alpha">
+              <span class="exp-dot" aria-hidden="true"></span>
+              <span class="exp-title">Alpha Advertise Marketing Agency — Motion Graphic Artist (Intern) · Mumbai</span>
+              <span class="exp-year">JUN 2021 — SEP 2021</span>
+            </button>
+            <button class="exp-row" type="button" data-index="zeedz">
+              <span class="exp-dot" aria-hidden="true"></span>
+              <span class="exp-title">Zeedz Innovations — Creative &amp; Product Design Contributor (Startup)</span>
+              <span class="exp-year">STARTUP PRODUCT</span>
+            </button>
+            <button class="exp-row" type="button" data-index="bavfx">
+              <span class="exp-dot" aria-hidden="true"></span>
+              <span class="exp-title">Bachelor of Animation and VFX — Arena Animation (Bharathiar University)</span>
+              <span class="exp-year">JUL 2018 — MAY 2021</span>
+            </button>
+            <button class="exp-row" type="button" data-index="hsc">
+              <span class="exp-dot" aria-hidden="true"></span>
+              <span class="exp-title">Higher Secondary Education — GHSS Kadayal</span>
+              <span class="exp-year">JUN 2016 — APR 2018</span>
+            </button>
+          </div>
+
+          <div class="exp-detail-panel" id="expDetailPanel">
+            <div class="exp-detail-header">
+              <span class="micro-index" id="expDetailRole">CORNERSTONE DESIGN AGENCY · FULL-TIME</span>
+              <span class="micro-index" id="expDetailLoc">TRIVANDRUM, INDIA</span>
+            </div>
+            <ul class="exp-bullets" id="expBullets"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: PRECISION IN CRAFT — INTERACTIVE SOFTWARE & SKILLS KEYPAD
+    ========================================================== -->
+    <section class="craft-section">
+      <div class="craft-bleed-title" aria-hidden="true">Precision In Craft</div>
+      <div class="container craft-inner">
+        <h2 class="sr-only">Precision In Craft — Software and Core Skills</h2>
+
+        <div class="keypad-unit" role="group" aria-label="Interactive Software and Skill Keypad">
+          <div class="keypad-pill">
+            <span class="pill-dot"></span>
+            <span id="keypadScreen">KEY 01 · BRANDING &amp; ILLUSTRATOR</span>
+          </div>
+
+          <div class="keypad-chassis">
+            <button class="keycap is-pressed" type="button" data-key="01" data-title="BRANDING &amp; ILLUSTRATOR"
+              data-copy="Adobe Illustrator — Brand identity development, logo design, brand guidelines, visual identity systems, typography &amp; layout.">
+              <span class="key-num">01</span>
+              <span class="key-lbl">BRAND</span>
+            </button>
+            <button class="keycap" type="button" data-key="02" data-title="GRAPHIC &amp; PRINT SUITE"
+              data-copy="Adobe Photoshop &amp; InDesign — Digital &amp; print design, social media creatives, advertising campaigns, and visual storytelling.">
+              <span class="key-num">02</span>
+              <span class="key-lbl">PRINT</span>
+            </button>
+            <button class="keycap" type="button" data-key="03" data-title="MOTION · AFTER EFFECTS"
+              data-copy="Adobe After Effects — Motion graphics, 2D animation, storyboarding, animated posters, and campaign commercials.">
+              <span class="key-num">03</span>
+              <span class="key-lbl">MOTION</span>
+            </button>
+            <button class="keycap" type="button" data-key="04" data-title="VIDEO · PREMIERE PRO"
+              data-copy="Adobe Premiere Pro — Video editing, narration sync, sound effects integration, and animated advertising cuts.">
+              <span class="key-num">04</span>
+              <span class="key-lbl">VIDEO</span>
+            </button>
+            <button class="keycap" type="button" data-key="05" data-title="UI/UX · FIGMA SYSTEMS"
+              data-copy="Figma — User research, user flows, wireframing, UI design, interactive prototyping, usability testing, and design systems.">
+              <span class="key-num">05</span>
+              <span class="key-lbl">FIGMA</span>
+            </button>
+            <button class="keycap" type="button" data-key="06" data-title="WEB · CODE &amp; WEBFLOW"
+              data-copy="Webflow, HTML, CSS &amp; JavaScript — Translating product UI and design systems into responsive digital experiences.">
+              <span class="key-num">06</span>
+              <span class="key-lbl">WEB</span>
+            </button>
+            <button class="keycap" type="button" data-key="07" data-title="3D &amp; WORKFLOW TOOLS"
+              data-copy="Blender (Basic), Canva, Notion &amp; MS Office — Rapid 3D concept exploration, production docs, and creative coordination.">
+              <span class="key-num">07</span>
+              <span class="key-lbl">TOOLS</span>
+            </button>
+            <button class="keycap" type="button" data-key="08" data-title="CREATIVE LEADERSHIP"
+              data-copy="Creative strategy, team coordination, design reviews, mentoring junior designers, and direct client communication.">
+              <span class="key-num">08</span>
+              <span class="key-lbl">LEAD</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="craft-caption" id="craftCaption">
+          Adobe Illustrator — Brand identity development, logo design, brand guidelines, visual identity systems,
+          typography &amp; layout.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: DARK FULL-BLEED SKILLS & STACK INDEX
+    ========================================================== -->
+    <section class="dark-index-section" id="archive">
+      <div class="container">
+        <div class="section-micro-header">
+          <span class="micro-index micro-index-muted">04 / CORE SKILLS &amp; SOFTWARE STACK</span>
+          <span class="micro-index micro-index-muted">CAPABILITIES DIRECTORY</span>
+        </div>
+      </div>
+
+      <ul class="archive-index-list" id="archiveIndexList">
+        <li class="archive-row" data-project="02">
+          <div class="container archive-row-inner">
+            <span class="arc-client">BRANDING &amp; IDENTITY DESIGN</span>
+            <span class="arc-disc">LOGO DESIGN · GUIDELINES · VISUAL SYSTEMS · TYPOGRAPHY</span>
+            <span class="arc-year">ILLUSTRATOR ↗</span>
+          </div>
+        </li>
+        <li class="archive-row" data-project="01">
+          <div class="container archive-row-inner">
+            <span class="arc-client">GRAPHIC &amp; VISUAL DESIGN</span>
+            <span class="arc-disc">DIGITAL &amp; PRINT · SOCIAL CREATIVES · AD CAMPAIGNS</span>
+            <span class="arc-year">PHOTOSHOP · INDESIGN ↗</span>
+          </div>
+        </li>
+        <li class="archive-row" data-project="10">
+          <div class="container archive-row-inner">
+            <span class="arc-client">MOTION DESIGN &amp; 2D ANIMATION</span>
+            <span class="arc-disc">STORYBOARDING · ANIMATED ADS · VIDEO EDITING</span>
+            <span class="arc-year">AFTER EFFECTS · PREMIERE ↗</span>
+          </div>
+        </li>
+        <li class="archive-row is-highlighted" data-project="featured">
+          <div class="container archive-row-inner">
+            <span class="arc-client">UI/UX &amp; PRODUCT DESIGN</span>
+            <span class="arc-disc">USER RESEARCH · FLOWS · WIREFRAMING · PROTOTYPING · SYSTEMS</span>
+            <span class="arc-year">FIGMA · WEBFLOW ↗</span>
+          </div>
+        </li>
+        <li class="archive-row" data-project="07">
+          <div class="container archive-row-inner">
+            <span class="arc-client">CREATIVE LEADERSHIP</span>
+            <span class="arc-disc">CREATIVE STRATEGY · DESIGN REVIEWS · MENTORING · CLIENT COMMS</span>
+            <span class="arc-year">CORNERSTONE · ZEEDZ ↗</span>
+          </div>
+        </li>
+        <li class="archive-row" data-project="11">
+          <div class="container archive-row-inner">
+            <span class="arc-client">DEVELOPMENT FUNDAMENTALS</span>
+            <span class="arc-disc">HTML · CSS · JAVASCRIPT · INTERACTIVE HANDOFF</span>
+            <span class="arc-year">FRONTEND ↗</span>
+          </div>
+        </li>
+        <li class="archive-row" data-project="04">
+          <div class="container archive-row-inner">
+            <span class="arc-client">3D &amp; WORKFLOW SUITE</span>
+            <span class="arc-disc">BLENDER (BASIC) · CANVA · NOTION · MS OFFICE</span>
+            <span class="arc-year">PRODUCTION ↗</span>
+          </div>
+        </li>
+        <li class="archive-row" data-project="05">
+          <div class="container archive-row-inner">
+            <span class="arc-client">BACHELOR OF ANIMATION &amp; VFX</span>
+            <span class="arc-disc">ARENA ANIMATION, TRIVANDRUM · BHARATHIAR UNIVERSITY</span>
+            <span class="arc-year">2018–2021 ↗</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: DARK 3-COLUMN PRACTICE PILLARS
+    ========================================================== -->
+    <section class="dark-journal-section">
+      <div class="container">
+        <div class="section-micro-header journal-top-rule">
+          <span class="micro-index micro-index-muted">05 / PRACTICE PILLARS</span>
+          <span class="micro-index micro-index-muted">BRAND · MOTION · PRODUCT</span>
+        </div>
+
+        <div class="journal-grid">
+          <article class="journal-card journal-card-tall">
+            <div class="journal-media">
+              <img src="assets/journal-drinks.svg" alt="Vibrant brand campaign creative study" loading="lazy" />
+            </div>
+            <div class="journal-meta">
+              <span class="journal-tag">CORNERSTONE DESIGN AGENCY · 2023–PRESENT</span>
+              <h3 class="journal-title">Brand Identity, Campaigns &amp; Team Mentoring</h3>
+              <p class="journal-copy">Translating client goals into cohesive brand systems, marketing creatives,
+                animated posters, and mentored design output.</p>
+            </div>
+          </article>
+
+          <article class="journal-card">
+            <div class="journal-media journal-media-wide">
+              <img src="assets/journal-botanical.svg" alt="Educational visual storytelling illustration"
+                loading="lazy" />
+            </div>
+            <div class="journal-meta">
+              <span class="journal-tag">EDUCATIONAL GAMERS &amp; ALPHA ADVERTISE · 2021–2023</span>
+              <h3 class="journal-title">Motion Graphics &amp; Visual Storytelling</h3>
+              <p class="journal-copy">Animated CBSE Class 6–8 science eLearning modules with narration and sound, plus
+                commercial social ad motion in Mumbai.</p>
+            </div>
+          </article>
+
+          <article class="journal-card">
+            <div class="journal-media journal-media-framed">
+              <img src="assets/work-packaging.jpg" alt="Zeedz Innovations product and UI system study" loading="lazy" />
+            </div>
+            <div class="journal-meta">
+              <span class="journal-tag">ZEEDZ INNOVATIONS · STARTUP PRODUCT</span>
+              <h3 class="journal-title">Product UI/UX, Billing Apps &amp; Launch Strategy</h3>
+              <p class="journal-copy">Designed user flows, wireframes, and interfaces for food delivery and billing
+                applications alongside developers and founders.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION 9: LIGHT GREY FOOTER & MONUMENTAL CONTACT CTA
+  ========================================================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-top">
+      <div class="footer-col">
+        <span class="footer-col-label">LOCATION &amp; PHONE</span>
+        <p class="footer-col-val">
+          Tamil Nadu, India<br />
+          <a href="tel:+918300361168">+91 8300361168</a>
+        </p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-label">CONNECT</span>
+        <p class="footer-col-val">
+          <a href="https://www.linkedin.com/in/jijo-r" target="_blank" rel="noopener noreferrer">LinkedIn / in/jijo-r
+            ↗</a><br />
+          <a href="#experience">Experience &amp; Education</a>
+        </p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-label">AVAILABILITY</span>
+        <p class="footer-col-val">5+ Years Experience<br />Brand · Graphic · Motion · UI/UX</p>
+      </div>
+    </div>
+
+    <div class="container footer-cta-wrap">
+      <button class="footer-mega-cta" id="openContactModal" type="button"
+        aria-label="Send an inquiry to jijorajanofficial@gmail.com">
+        <span class="mega-email-lines">
+          <span>JIJORAJANOFFICIAL</span>
+          <span>@GMAIL.COM</span>
+        </span>
+        <span class="mega-arrow" aria-hidden="true">↗</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL: BEHANCE-STYLE PROJECT CASE PRESENTATION
+  ========================================================== -->
+  <div class="behance-backdrop" id="projectModal" hidden aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modalTitle">
+    <div class="behance-shell" id="behanceShell">
+      <!-- Sticky Top Project Bar -->
+      <header class="behance-topbar">
+        <div class="behance-topbar-left">
+          <div class="behance-avatar" aria-hidden="true">JR</div>
+          <div class="behance-title-group">
+            <h2 class="behance-top-title" id="modalTitle">Project Title</h2>
+            <div class="behance-top-sub">
+              <span id="modalAuthor">Jijo Rajan</span>
+              <span>·</span>
+              <span id="modalFields">Brand Identity · Graphic Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="behance-topbar-actions">
+          <div class="behance-nav-arrows" aria-label="Project navigation">
+            <button class="behance-icon-btn" id="prevProjectBtn" type="button" title="Previous project"
+              aria-label="Previous project">←</button>
+            <button class="behance-icon-btn" id="nextProjectBtn" type="button" title="Next project"
+              aria-label="Next project">→</button>
+          </div>
+          <button class="behance-close-btn" id="closeProjectModal" type="button"
+            aria-label="Close project presentation">✕</button>
+        </div>
+      </header>
+
+      <!-- Main Behance Presentation Layout -->
+      <div class="behance-stage">
+        <article class="behance-canvas" id="behanceCanvas">
+          <!-- Populated dynamically by app.js -->
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL: CONTACT / BRIEF DRAWER
+  ========================================================== -->
+  <div class="modal-backdrop" id="contactModal" hidden aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="contactModalTitle">
+    <div class="modal-dialog modal-dialog-sm">
+      <button class="modal-close" id="closeContactModal" type="button" aria-label="Close contact dialog">CLOSE
+        ✕</button>
+      <span class="micro-index">DIRECT INQUIRY · TAMIL NADU, INDIA</span>
+      <h2 class="modal-title" id="contactModalTitle">Work with Jijo Rajan</h2>
+      <p class="modal-summary">Brand Identity, Graphic Design, Motion Graphics, and UI/UX commissions or full-time
+        opportunities.</p>
+
+      <div class="copy-email-bar">
+        <span class="copy-email-text">jijorajanofficial@gmail.com</span>
+        <button class="copy-btn" id="copyEmailBtn" type="button">COPY ADDRESS</button>
+      </div>
+
+      <div class="contact-direct-row">
+        <a href="tel:+918300361168" class="contact-pill">+91 8300361168</a>
+        <a href="https://www.linkedin.com/in/jijo-r" target="_blank" rel="noopener noreferrer"
+          class="contact-pill">linkedin.com/in/jijo-r ↗</a>
+      </div>
+
+      <form class="brief-form" id="briefForm">
+        <label class="form-field">
+          <span>YOUR NAME</span>
+          <input type="text" name="name" required placeholder="Alex Rivera" />
+        </label>
+        <label class="form-field">
+          <span>EMAIL</span>
+          <input type="email" name="email" required placeholder="alex@company.com" />
+        </label>
+        <label class="form-field">
+          <span>DISCIPLINE</span>
+          <select name="scope">
+            <option value="Brand Identity System">Brand Identity &amp; Guidelines</option>
+            <option value="Graphic & Campaign Design">Graphic &amp; Campaign Design</option>
+            <option value="Motion Graphics & Animation">Motion Graphics &amp; 2D Animation</option>
+            <option value="UI/UX & Product Design">UI/UX &amp; Product Design</option>
+          </select>
+        </label>
+        <label class="form-field">
+          <span>PROJECT BRIEF</span>
+          <textarea name="notes" rows="3" required
+            placeholder="Timeline, deliverables, and creative goals..."></textarea>
+        </label>
+        <button class="submit-brief-btn" type="submit">SEND INQUIRY ↗</button>
+        <p class="form-feedback" id="formFeedback" hidden></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

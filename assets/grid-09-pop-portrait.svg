@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <pattern id="popDots" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="#0052FF"/>
+      <circle cx="60" cy="60" r="46" fill="#FFE600"/>
+    </pattern>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7C7A5"/>
+      <stop offset="100%" stop-color="#E5A67D"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6B2E16"/>
+      <stop offset="100%" stop-color="#2D1106"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B2E8A"/>
+      <stop offset="50%" stop-color="#0055FF"/>
+      <stop offset="100%" stop-color="#04154A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pop Art Halftone Dot Backdrop -->
+  <rect width="800" height="800" fill="url(#popDots)"/>
+
+  <!-- Shoulders & Royal Blue Blazer -->
+  <path d="M120 800 L160 570 Q210 510 400 510 Q590 510 640 570 L680 800 Z" fill="#003EC4"/>
+  <!-- Blazer Lapels -->
+  <polygon points="270,518 355,800 260,800 210,590" fill="#002B8A"/>
+  <polygon points="530,518 445,800 540,800 590,590" fill="#002B8A"/>
+
+  <!-- Bright Yellow Turtleneck -->
+  <path d="M295 516 L505 516 L465 800 L335 800 Z" fill="#FFE600"/>
+  <rect x="342" y="458" width="116" height="92" rx="14" fill="#FFD400"/>
+
+  <!-- Neck & Chin Shadow -->
+  <rect x="358" y="410" width="84" height="64" fill="#D9946A"/>
+
+  <!-- Back Bob Hair Silhouette -->
+  <path d="M235 280 Q235 120 400 120 Q565 120 565 280 L575 438 Q515 454 475 436 L475 290 L325 290 L325 436 Q285 454 225 438 Z" fill="url(#hair)"/>
+
+  <!-- Face Oval -->
+  <path d="M285 245 Q285 155 400 155 Q515 155 515 245 Q515 415 400 442 Q285 415 285 245 Z" fill="url(#skin)"/>
+
+  <!-- Straight Bangs -->
+  <path d="M268 232 Q278 118 400 118 Q522 118 532 232 Q465 215 400 226 Q335 215 268 232 Z" fill="url(#hair)"/>
+
+  <!-- Oversized Cobalt-Blue Geometric Sunglasses -->
+  <g transform="translate(0, 6)">
+    <rect x="262" y="248" width="124" height="86" rx="18" fill="#0044DD" stroke="#002288" stroke-width="6"/>
+    <rect x="414" y="248" width="124" height="86" rx="18" fill="#0044DD" stroke="#002288" stroke-width="6"/>
+    <rect x="380" y="270" width="40" height="16" fill="#0044DD"/>
+    <rect x="274" y="260" width="100" height="62" rx="10" fill="url(#lens)"/>
+    <rect x="426" y="260" width="100" height="62" rx="10" fill="url(#lens)"/>
+    <!-- Crisp Diagonal Specular Reflections -->
+    <polygon points="286,260 318,260 288,322 274,322" fill="#FFFFFF" opacity="0.35"/>
+    <polygon points="438,260 470,260 440,322 426,322" fill="#FFFFFF" opacity="0.35"/>
+  </g>
+
+  <!-- Minimalist Nose & Crimson Lip -->
+  <path d="M396 348 L392 368 L404 371" fill="none" stroke="#BA7750" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M366 396 Q400 388 434 396 Q400 416 366 396 Z" fill="#E62117"/>
+</svg>

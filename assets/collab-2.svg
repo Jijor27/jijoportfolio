@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9D7D2"/>
+      <stop offset="100%" stop-color="#A8A39B"/>
+    </linearGradient>
+    <linearGradient id="hair2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C86330"/>
+      <stop offset="100%" stop-color="#8A3916"/>
+    </linearGradient>
+    <linearGradient id="skin2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7D3BE"/>
+      <stop offset="100%" stop-color="#E2B296"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg2)"/>
+  <!-- Soft Studio Backdrop Shadow -->
+  <rect x="380" y="40" width="180" height="620" fill="#8C8780" opacity="0.25"/>
+  <!-- Curly Auburn Hair Halo -->
+  <g fill="url(#hair2)">
+    <circle cx="300" cy="180" r="95"/>
+    <circle cx="215" cy="210" r="62"/>
+    <circle cx="385" cy="210" r="62"/>
+    <circle cx="195" cy="285" r="54"/>
+    <circle cx="405" cy="285" r="54"/>
+    <circle cx="240" cy="140" r="52"/>
+    <circle cx="360" cy="140" r="52"/>
+  </g>
+  <!-- Crisp White Oxford Shirt -->
+  <path d="M60 720 L105 505 Q170 440 300 440 Q430 440 495 505 L540 720 Z" fill="#F9F9F7"/>
+  <polygon points="225,442 300,560 250,575 190,468" fill="#E6E5E0"/>
+  <polygon points="375,442 300,560 350,575 410,468" fill="#E6E5E0"/>
+  <!-- Neck -->
+  <rect x="262" y="368" width="76" height="82" rx="18" fill="#DBA688"/>
+  <!-- Face -->
+  <path d="M214 252 Q214 170 300 170 Q386 170 386 252 Q386 380 300 396 Q214 380 214 252 Z" fill="url(#skin2)"/>
+  <path d="M244 254 Q260 248 276 254" fill="none" stroke="#6E351B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M324 254 Q340 248 356 254" fill="none" stroke="#6E351B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="260" cy="272" r="5.5" fill="#3B251B"/>
+  <circle cx="340" cy="272" r="5.5" fill="#3B251B"/>
+  <path d="M266 334 Q300 364 334 334 Z" fill="#FFFFFF"/>
+</svg>

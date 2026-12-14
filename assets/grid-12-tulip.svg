@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bgGlow" cx="52%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#1B1210"/>
+      <stop offset="100%" stop-color="#060606"/>
+    </radialGradient>
+    <linearGradient id="stemGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7B9B3A"/>
+      <stop offset="50%" stop-color="#3C5418"/>
+      <stop offset="100%" stop-color="#192608"/>
+    </linearGradient>
+    <linearGradient id="petalBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9A2E"/>
+      <stop offset="55%" stop-color="#E63928"/>
+      <stop offset="100%" stop-color="#6B0F1A"/>
+    </linearGradient>
+    <linearGradient id="petalFront" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFD166"/>
+      <stop offset="35%" stop-color="#FF6B2B"/>
+      <stop offset="78%" stop-color="#C81E32"/>
+      <stop offset="100%" stop-color="#4A0A14"/>
+    </linearGradient>
+    <linearGradient id="petalHighlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE79E"/>
+      <stop offset="50%" stop-color="#FF7F3F"/>
+      <stop offset="100%" stop-color="#A81828"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bgGlow)"/>
+
+  <!-- Curved Botanical Stem -->
+  <path d="M460 800 Q450 610 420 450" fill="none" stroke="url(#stemGrad)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M466 800 Q456 610 426 450" fill="none" stroke="#9BBF4F" stroke-width="4" opacity="0.4"/>
+
+  <!-- Parrot Tulip Petals (Back Layer) -->
+  <path d="M420 475 C280 420, 210 260, 265 140 C310 185, 345 140, 385 110 C425 180, 465 340, 420 475 Z" fill="url(#petalBack)"/>
+  <path d="M420 475 C560 440, 665 300, 620 170 C560 195, 515 150, 460 140 C410 230, 395 360, 420 475 Z" fill="url(#petalBack)" opacity="0.92"/>
+
+  <!-- Ruffled Center Cup Petal -->
+  <path d="M420 480 C320 440, 285 275, 355 170 C405 190, 455 145, 505 185 C555 265, 520 430, 420 480 Z" fill="url(#petalFront)"/>
+
+  <!-- Sweeping Foreground Ruffled Petal -->
+  <path d="M415 485 C475 495, 595 435, 645 310 C610 265, 560 295, 525 255 C480 280, 445 380, 415 485 Z" fill="url(#petalHighlight)"/>
+
+  <!-- Left Folded Flame Petal -->
+  <path d="M420 485 C330 470, 240 375, 225 265 C270 250, 305 295, 345 270 C385 325, 405 405, 420 485 Z" fill="url(#petalFront)" opacity="0.95"/>
+
+  <!-- Fine Botanical Petal Veins -->
+  <g fill="none" stroke="#FFE5B4" stroke-width="1.4" opacity="0.28">
+    <path d="M420 470 Q350 340 330 205"/>
+    <path d="M420 470 Q415 320 420 180"/>
+    <path d="M420 470 Q495 345 550 225"/>
+    <path d="M420 470 Q535 385 615 315"/>
+    <path d="M420 470 Q305 375 245 280"/>
+  </g>
+</svg>
